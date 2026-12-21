@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm 서민기 (MinKey Seo)
+# Hi, I'm 서민기 (MinKi Seo)
 
 **System · IoT · Edge AI Engineer**  
 현실의 문제를 하드웨어·리눅스 네트워크·AI 코딩으로 끝까지 해결합니다.
