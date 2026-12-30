@@ -8,6 +8,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-seominkey.github.io-0F766E?style=flat-square&logo=astro&logoColor=white)](https://seominkey.github.io)
 [![About](https://img.shields.io/badge/About_%26_Experience-1E293B?style=flat-square)](https://seominkey.github.io/about/)
 [![Side Projects](https://img.shields.io/badge/Side_Projects-1E293B?style=flat-square)](https://seominkey.github.io/projects/)
+[![Email](https://img.shields.io/badge/Email-minkey.dev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:minkey.dev@gmail.com)
 
 </div>
 
@@ -27,7 +28,7 @@
 
 | 프로젝트 | 핵심 내용 | 기술 스택 | 링크 |
 | :--- | :--- | :--- | :---: |
-| **ODROID-H3 홈 IoT 테스트베드 & 엣지 비전 AI** | SmartThings 클라우드 의존성을 제거한 Home Assistant 로컬 1-Tier 인프라 및 OpenVINO YOLO11n 어항 모니터링 | `ODROID-H3` `Docker` `Home Assistant` `Z2M` `OpenVINO` `FastAPI` | [상세 보기](https://seominkey.github.io/projects/project-1) |
+| **ODROID-H3 홈 IoT 테스트베드 & 엣지 비전 AI** | SmartThings 클라우드 의존성을 제거한 Home Assistant 로컬 1-Tier 인프라 및 OpenVINO YOLO11n 어항 모니터링 | `ODROID-H3` `Docker` `Home Assistant` `Z2M` `OpenVINO` `FastAPI` | [상세 보기](https://seominkey.github.io/projects/project-1) · [Repo](https://github.com/SeoMinKey/fish-vision) |
 | **시니어희망연구소 (DL-UP · phonescam) 실무 개발** | `Next.js` 보이스피싱 대응 평가 서비스 통합, DB·평가 상태 머신·MediaPipe PoC 연동 및 운영 배포 | `Spring Boot` `Next.js` `PostgreSQL` `MediaPipe` `Nginx` | [상세 보기](https://seominkey.github.io/projects/project-2) · [Demo](https://dl-up.com/vp/demo) |
 | **Log-Like (AST 기반 AI 디버깅 기록 익스텐션)** | AST 코드 분석과 로컬 LLM(`Ollama`)으로 에러와 디버깅 맥락을 자산화하는 VS Code 확장 툴 | `AST` `FastAPI` `Ollama` `SQLite` `Docker` | [상세 보기](https://seominkey.github.io/projects/project-3) · [Repo](https://github.com/KNU-CapstoneDesignOrg/Log_Like) |
 
