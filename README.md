@@ -76,7 +76,7 @@
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SeoMinKey&show_icons=true&hide_border=true&theme=transparent)](https://github.com/SeoMinKey)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SeoMinKey&layout=compact&hide_border=true&theme=transparent)](https://github.com/SeoMinKey)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SeoMinKey&theme=transparent)](https://github.com/SeoMinKey)
+[![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SeoMinKey&theme=transparent)](https://github.com/SeoMinKey)
 
 </div>
